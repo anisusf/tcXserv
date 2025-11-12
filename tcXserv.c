@@ -1,4 +1,3 @@
-/* tcpserver.c */
 #include <tcXser.h>
 
 
